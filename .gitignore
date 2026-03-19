@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+data/faiss_index/
+data/embedding_cache/
+data/eval_report.json
+logs/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,722 @@
+[
+  {
+    "id": 1,
+    "subject": "Physics",
+    "question": "What is Newton's first law of motion?",
+    "answer": "Newton's first law states that an object at rest stays at rest and an object in motion stays in motion with the same speed and direction unless acted upon by an unbalanced external force. This is also known as the law of inertia."
+  },
+  {
+    "id": 2,
+    "subject": "Physics",
+    "question": "What is Newton's second law of motion?",
+    "answer": "Newton's second law states that the acceleration of an object is directly proportional to the net force acting on it and inversely proportional to its mass. Mathematically, F = ma, where F is force, m is mass, and a is acceleration."
+  },
+  {
+    "id": 3,
+    "subject": "Physics",
+    "question": "What is Newton's third law of motion?",
+    "answer": "Newton's third law states that for every action, there is an equal and opposite reaction. When one body exerts a force on a second body, the second body exerts a force equal in magnitude but opposite in direction on the first body."
+  },
+  {
+    "id": 4,
+    "subject": "Physics",
+    "question": "What is the law of conservation of energy?",
+    "answer": "The law of conservation of energy states that energy cannot be created or destroyed, only transformed from one form to another. The total energy of an isolated system remains constant over time."
+  },
+  {
+    "id": 5,
+    "subject": "Physics",
+    "question": "What is Ohm's law?",
+    "answer": "Ohm's law states that the current flowing through a conductor is directly proportional to the voltage across it and inversely proportional to its resistance. Mathematically, V = IR, where V is voltage, I is current, and R is resistance."
+  },
+  {
+    "id": 6,
+    "subject": "Physics",
+    "question": "What is the difference between speed and velocity?",
+    "answer": "Speed is a scalar quantity that refers to how fast an object is moving, measured as distance per unit time. Velocity is a vector quantity that includes both speed and direction. An object moving at constant speed in a circle has changing velocity because its direction changes."
+  },
+  {
+    "id": 7,
+    "subject": "Physics",
+    "question": "What is electromagnetic induction?",
+    "answer": "Electromagnetic induction is the production of an electromotive force (EMF) across a conductor when it is exposed to a changing magnetic field. Discovered by Michael Faraday, it is the principle behind electric generators, transformers, and inductors."
+  },
+  {
+    "id": 8,
+    "subject": "Physics",
+    "question": "What is the photoelectric effect?",
+    "answer": "The photoelectric effect is the emission of electrons from a metal surface when light of sufficient frequency shines on it. Einstein explained this by proposing that light consists of photons with energy E = hf. This demonstrated the particle nature of light."
+  },
+  {
+    "id": 9,
+    "subject": "Physics",
+    "question": "What is the Heisenberg uncertainty principle?",
+    "answer": "The Heisenberg uncertainty principle states that it is impossible to simultaneously know both the exact position and exact momentum of a particle. The more precisely one is measured, the less precisely the other can be known. Mathematically, Δx · Δp ≥ ℏ/2."
+  },
+  {
+    "id": 10,
+    "subject": "Physics",
+    "question": "What is the theory of special relativity?",
+    "answer": "Einstein's special relativity (1905) states that the laws of physics are the same in all inertial frames of reference and the speed of light in vacuum is constant for all observers. Key consequences include time dilation, length contraction, and mass-energy equivalence (E = mc²)."
+  },
+  {
+    "id": 11,
+    "subject": "Physics",
+    "question": "What is the difference between kinetic and potential energy?",
+    "answer": "Kinetic energy is the energy of motion, calculated as KE = ½mv². Potential energy is stored energy due to position or configuration. Gravitational potential energy is PE = mgh. Together they form mechanical energy, which is conserved in the absence of non-conservative forces."
+  },
+  {
+    "id": 12,
+    "subject": "Physics",
+    "question": "What is the Doppler effect?",
+    "answer": "The Doppler effect is the change in frequency or wavelength of a wave as the source and observer move relative to each other. When they approach, frequency increases (blueshift); when they move apart, frequency decreases (redshift). It applies to sound, light, and all waves."
+  },
+  {
+    "id": 13,
+    "subject": "Physics",
+    "question": "What are the four fundamental forces of nature?",
+    "answer": "The four fundamental forces are: (1) Gravitational force — weakest, infinite range, governs large-scale structure; (2) Electromagnetic force — acts on charged particles; (3) Strong nuclear force — strongest, holds quarks together in protons and neutrons; (4) Weak nuclear force — responsible for radioactive decay."
+  },
+  {
+    "id": 14,
+    "subject": "Physics",
+    "question": "What is the Bohr model of the atom?",
+    "answer": "The Bohr model describes the atom as a small, positively charged nucleus surrounded by electrons that travel in circular orbits at fixed energy levels. Electrons can jump between levels by absorbing or emitting photons of specific energies. While simplified, it successfully explained hydrogen's spectral lines."
+  },
+  {
+    "id": 15,
+    "subject": "Physics",
+    "question": "What is Coulomb's law?",
+    "answer": "Coulomb's law states that the electrostatic force between two point charges is directly proportional to the product of their charges and inversely proportional to the square of the distance between them. F = kq₁q₂/r², where k ≈ 8.99 × 10⁹ N·m²/C²."
+  },
+  {
+    "id": 16,
+    "subject": "Physics",
+    "question": "What is the wave-particle duality?",
+    "answer": "Wave-particle duality is the concept that all matter and energy exhibits both wave-like and particle-like properties. Light behaves as a wave in diffraction and interference but as particles (photons) in the photoelectric effect. De Broglie extended this to matter, with wavelength λ = h/p."
+  },
+  {
+    "id": 17,
+    "subject": "Physics",
+    "question": "What is thermodynamics?",
+    "answer": "Thermodynamics is the branch of physics dealing with heat, work, temperature, and energy. Its four laws are: Zeroth law (thermal equilibrium is transitive), First law (energy conservation), Second law (entropy always increases in isolated systems), and Third law (entropy approaches zero as temperature approaches absolute zero)."
+  },
+  {
+    "id": 18,
+    "subject": "Physics",
+    "question": "What is the Schrödinger equation?",
+    "answer": "The Schrödinger equation is the fundamental equation of quantum mechanics that describes how the quantum state of a physical system changes over time. The time-dependent form is iℏ(∂Ψ/∂t) = ĤΨ, where Ψ is the wave function and Ĥ is the Hamiltonian operator."
+  },
+  {
+    "id": 19,
+    "subject": "Physics",
+    "question": "What is the difference between AC and DC current?",
+    "answer": "DC (direct current) flows in one direction only, like from a battery. AC (alternating current) periodically reverses direction, typically as a sine wave. AC is used in power distribution because it can be easily transformed to different voltages. Household outlets provide AC at 50 or 60 Hz."
+  },
+  {
+    "id": 20,
+    "subject": "Physics",
+    "question": "What is the concept of entropy?",
+    "answer": "Entropy is a measure of disorder or randomness in a system. The second law of thermodynamics states that the total entropy of an isolated system always increases over time. It determines the direction of spontaneous processes and sets the arrow of time. S = k_B ln(W) in statistical mechanics."
+  },
+  {
+    "id": 21,
+    "subject": "Physics",
+    "question": "What is refraction of light?",
+    "answer": "Refraction is the bending of light as it passes from one medium to another with a different refractive index. It occurs because light travels at different speeds in different media. Snell's law describes this: n₁sin(θ₁) = n₂sin(θ₂). Refraction causes phenomena like the bending of a straw in water."
+  },
+  {
+    "id": 22,
+    "subject": "Physics",
+    "question": "What is nuclear fission?",
+    "answer": "Nuclear fission is a reaction in which a heavy atomic nucleus splits into two or more lighter nuclei, releasing a large amount of energy. It powers nuclear reactors and atomic bombs. Uranium-235 and Plutonium-239 are common fissile materials. The mass defect converts to energy via E = mc²."
+  },
+  {
+    "id": 23,
+    "subject": "Physics",
+    "question": "What is the gravitational constant?",
+    "answer": "The gravitational constant G ≈ 6.674 × 10⁻¹¹ N·m²/kg² appears in Newton's law of universal gravitation: F = Gm₁m₂/r². It quantifies the strength of gravitational attraction. It was first measured by Henry Cavendish in 1798 using a torsion balance experiment."
+  },
+  {
+    "id": 24,
+    "subject": "Physics",
+    "question": "What is simple harmonic motion?",
+    "answer": "Simple harmonic motion (SHM) is periodic motion where the restoring force is directly proportional to displacement and directed toward the equilibrium position. F = -kx. Examples include a mass on a spring and a pendulum for small angles. The motion is sinusoidal with period T = 2π√(m/k)."
+  },
+  {
+    "id": 25,
+    "subject": "Physics",
+    "question": "What is the black body radiation?",
+    "answer": "A black body is an idealized object that absorbs all incident radiation. It emits radiation based solely on its temperature. Classical physics failed to explain its spectrum (ultraviolet catastrophe). Planck resolved this by proposing energy is quantized in packets E = hf, launching quantum mechanics."
+  },
+  {
+    "id": 26,
+    "subject": "Mathematics",
+    "question": "What is the Pythagorean theorem?",
+    "answer": "The Pythagorean theorem states that in a right triangle, the square of the hypotenuse equals the sum of squares of the other two sides: a² + b² = c². It is fundamental in geometry and has hundreds of known proofs. It extends to higher dimensions and non-Euclidean geometries."
+  },
+  {
+    "id": 27,
+    "subject": "Mathematics",
+    "question": "What is the quadratic formula?",
+    "answer": "The quadratic formula solves ax² + bx + c = 0: x = (-b ± √(b² - 4ac)) / 2a. The discriminant (b² - 4ac) determines the nature of roots: positive gives two real roots, zero gives one repeated root, and negative gives two complex conjugate roots."
+  },
+  {
+    "id": 28,
+    "subject": "Mathematics",
+    "question": "What is a derivative in calculus?",
+    "answer": "A derivative measures the instantaneous rate of change of a function with respect to its variable. Geometrically, it gives the slope of the tangent line at a point. Defined as f'(x) = lim(h→0) [f(x+h) - f(x)]/h. It is fundamental to optimization, physics, and engineering."
+  },
+  {
+    "id": 29,
+    "subject": "Mathematics",
+    "question": "What is an integral in calculus?",
+    "answer": "An integral computes the accumulation of a quantity, such as area under a curve. The definite integral ∫ₐᵇ f(x)dx gives the net signed area. The Fundamental Theorem of Calculus links integrals to antiderivatives: ∫ₐᵇ f(x)dx = F(b) - F(a), where F'(x) = f(x)."
+  },
+  {
+    "id": 30,
+    "subject": "Mathematics",
+    "question": "What is a matrix and what are its applications?",
+    "answer": "A matrix is a rectangular array of numbers arranged in rows and columns. Matrices are used in linear algebra to represent linear transformations, solve systems of linear equations, computer graphics, quantum mechanics, and machine learning. Key operations include addition, multiplication, transpose, and inverse."
+  },
+  {
+    "id": 31,
+    "subject": "Mathematics",
+    "question": "What is the Fundamental Theorem of Calculus?",
+    "answer": "The Fundamental Theorem of Calculus has two parts: (1) If F(x) = ∫ₐˣ f(t)dt, then F'(x) = f(x), connecting integration and differentiation. (2) ∫ₐᵇ f(x)dx = F(b) - F(a), where F is any antiderivative of f. It unifies differential and integral calculus."
+  },
+  {
+    "id": 32,
+    "subject": "Mathematics",
+    "question": "What is the concept of limits in calculus?",
+    "answer": "A limit describes the value a function approaches as its input approaches a particular value. Formally, lim(x→a) f(x) = L means f(x) gets arbitrarily close to L as x approaches a. Limits are the foundation of calculus, used to define derivatives, integrals, and continuity."
+  },
+  {
+    "id": 33,
+    "subject": "Mathematics",
+    "question": "What is a prime number?",
+    "answer": "A prime number is a natural number greater than 1 that has no positive divisors other than 1 and itself. The first few primes are 2, 3, 5, 7, 11, 13. The Fundamental Theorem of Arithmetic states every integer > 1 can be uniquely factored into primes. There are infinitely many primes."
+  },
+  {
+    "id": 34,
+    "subject": "Mathematics",
+    "question": "What is the binomial theorem?",
+    "answer": "The binomial theorem expands (a + b)ⁿ = Σ(k=0 to n) C(n,k) aⁿ⁻ᵏ bᵏ, where C(n,k) = n!/(k!(n-k)!) are binomial coefficients. These coefficients form Pascal's triangle. The theorem generalizes to non-integer exponents via the binomial series."
+  },
+  {
+    "id": 35,
+    "subject": "Mathematics",
+    "question": "What is linear algebra?",
+    "answer": "Linear algebra is the branch of mathematics dealing with vector spaces, linear mappings, and systems of linear equations. Core concepts include vectors, matrices, determinants, eigenvalues, and eigenvectors. It is essential in machine learning, computer graphics, quantum mechanics, and data science."
+  },
+  {
+    "id": 36,
+    "subject": "Mathematics",
+    "question": "What is probability theory?",
+    "answer": "Probability theory is the branch of mathematics that deals with the likelihood of events occurring. The probability of an event ranges from 0 (impossible) to 1 (certain). Key concepts include sample spaces, random variables, distributions (normal, binomial, Poisson), expected value, and variance."
+  },
+  {
+    "id": 37,
+    "subject": "Mathematics",
+    "question": "What is a differential equation?",
+    "answer": "A differential equation is an equation involving derivatives of an unknown function. Ordinary DEs (ODEs) involve one independent variable; partial DEs (PDEs) involve multiple. They model physical phenomena like population growth (dy/dt = ky), heat transfer, wave propagation, and circuit behavior."
+  },
+  {
+    "id": 38,
+    "subject": "Mathematics",
+    "question": "What is the concept of eigenvalues and eigenvectors?",
+    "answer": "For a square matrix A, if Av = λv for a nonzero vector v, then λ is an eigenvalue and v is the corresponding eigenvector. They reveal the fundamental structure of linear transformations. Applications include PCA in data science, vibration analysis, Google's PageRank, and quantum mechanics."
+  },
+  {
+    "id": 39,
+    "subject": "Mathematics",
+    "question": "What is Euler's formula?",
+    "answer": "Euler's formula states e^(ix) = cos(x) + i·sin(x), connecting exponential, trigonometric, and complex number theories. The special case e^(iπ) + 1 = 0 (Euler's identity) links five fundamental constants. It is essential in signal processing, quantum mechanics, and electrical engineering."
+  },
+  {
+    "id": 40,
+    "subject": "Mathematics",
+    "question": "What is mathematical induction?",
+    "answer": "Mathematical induction is a proof technique for statements about natural numbers. Step 1 (base case): prove the statement for n = 1. Step 2 (inductive step): assume it holds for n = k, then prove it for n = k+1. If both steps succeed, the statement holds for all natural numbers."
+  },
+  {
+    "id": 41,
+    "subject": "Mathematics",
+    "question": "What is the Taylor series?",
+    "answer": "A Taylor series represents a function as an infinite sum of terms involving its derivatives at a single point: f(x) = Σ(n=0 to ∞) f⁽ⁿ⁾(a)(x-a)ⁿ/n!. When a = 0, it is called a Maclaurin series. Examples: eˣ = 1 + x + x²/2! + ..., sin(x) = x - x³/3! + x⁵/5! - ..."
+  },
+  {
+    "id": 42,
+    "subject": "Mathematics",
+    "question": "What is the chain rule in calculus?",
+    "answer": "The chain rule computes the derivative of composite functions: if y = f(g(x)), then dy/dx = f'(g(x)) · g'(x). In Leibniz notation: dy/dx = (dy/du)(du/dx). It is essential for differentiating nested functions and is the backbone of backpropagation in neural networks."
+  },
+  {
+    "id": 43,
+    "subject": "Mathematics",
+    "question": "What are complex numbers?",
+    "answer": "Complex numbers have the form a + bi, where a is the real part, b is the imaginary part, and i = √(-1). They extend the real number line to a 2D plane. Operations include addition, multiplication, conjugation, and modulus. They are essential in signal processing, quantum mechanics, and polynomial theory."
+  },
+  {
+    "id": 44,
+    "subject": "Mathematics",
+    "question": "What is the concept of a function in mathematics?",
+    "answer": "A function f: A → B is a rule that assigns to each element in the domain A exactly one element in the codomain B. Types include linear, polynomial, exponential, logarithmic, and trigonometric. Functions can be injective (one-to-one), surjective (onto), or bijective (both)."
+  },
+  {
+    "id": 45,
+    "subject": "Mathematics",
+    "question": "What is the Fibonacci sequence?",
+    "answer": "The Fibonacci sequence is defined by F(0)=0, F(1)=1, F(n)=F(n-1)+F(n-2). The sequence is: 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, ... The ratio of consecutive terms approaches the golden ratio φ ≈ 1.618. It appears in nature, art, and has efficient computation via matrix exponentiation."
+  },
+  {
+    "id": 46,
+    "subject": "Mathematics",
+    "question": "What is the difference between permutation and combination?",
+    "answer": "A permutation is an ordered arrangement of objects: P(n,r) = n!/(n-r)!. A combination is a selection without regard to order: C(n,r) = n!/(r!(n-r)!). Example: choosing 3 from 5 people — combinations give 10 groups, while permutations give 60 ordered arrangements."
+  },
+  {
+    "id": 47,
+    "subject": "Mathematics",
+    "question": "What is the normal distribution?",
+    "answer": "The normal (Gaussian) distribution is a bell-shaped probability distribution defined by its mean μ and standard deviation σ. Its PDF is f(x) = (1/(σ√(2π))) e^(-(x-μ)²/(2σ²)). About 68% of data falls within 1σ, 95% within 2σ, and 99.7% within 3σ. It arises naturally due to the Central Limit Theorem."
+  },
+  {
+    "id": 48,
+    "subject": "Mathematics",
+    "question": "What is set theory?",
+    "answer": "Set theory is the mathematical study of collections of distinct objects. Key operations include union (A∪B), intersection (A∩B), complement (A'), and difference (A-B). Concepts include subsets, power sets, Cartesian products, and cardinality. It provides the foundation for modern mathematics."
+  },
+  {
+    "id": 49,
+    "subject": "Mathematics",
+    "question": "What is L'Hôpital's rule?",
+    "answer": "L'Hôpital's rule evaluates limits of indeterminate forms (0/0 or ∞/∞): if lim f(x)/g(x) is indeterminate, then it equals lim f'(x)/g'(x), provided the latter exists. It can be applied repeatedly. Example: lim(x→0) sin(x)/x = lim(x→0) cos(x)/1 = 1."
+  },
+  {
+    "id": 50,
+    "subject": "Mathematics",
+    "question": "What is the dot product and cross product of vectors?",
+    "answer": "The dot product a·b = |a||b|cos(θ) = a₁b₁+a₂b₂+a₃b₃ is a scalar measuring parallel alignment. The cross product a×b = |a||b|sin(θ)n̂ is a vector perpendicular to both, giving the area of the parallelogram they form. Dot product is used for projections; cross product for torque and normals."
+  },
+  {
+    "id": 51,
+    "subject": "Chemistry",
+    "question": "What is the periodic table?",
+    "answer": "The periodic table organizes all known chemical elements by increasing atomic number into rows (periods) and columns (groups). Elements in the same group share similar chemical properties due to having the same number of valence electrons. It was first developed by Dmitri Mendeleev in 1869."
+  },
+  {
+    "id": 52,
+    "subject": "Chemistry",
+    "question": "What is a chemical bond?",
+    "answer": "A chemical bond is a lasting attraction between atoms that enables formation of molecules. Main types: ionic bonds (electron transfer between metals and nonmetals), covalent bonds (electron sharing between nonmetals), and metallic bonds (sea of delocalized electrons). Bond type affects properties like melting point and conductivity."
+  },
+  {
+    "id": 53,
+    "subject": "Chemistry",
+    "question": "What is the difference between an atom and a molecule?",
+    "answer": "An atom is the smallest unit of an element that retains its chemical properties, consisting of protons, neutrons, and electrons. A molecule is a group of two or more atoms bonded together, such as H₂O (water) or O₂ (oxygen gas). Molecules can be elements or compounds."
+  },
+  {
+    "id": 54,
+    "subject": "Chemistry",
+    "question": "What is the pH scale?",
+    "answer": "The pH scale measures acidity or basicity of a solution, ranging from 0 to 14. pH = -log[H⁺]. pH < 7 is acidic, pH = 7 is neutral, pH > 7 is basic/alkaline. Each unit represents a tenfold change in H⁺ concentration. Common examples: stomach acid (pH 1-2), blood (pH 7.4), bleach (pH 12-13)."
+  },
+  {
+    "id": 55,
+    "subject": "Chemistry",
+    "question": "What is the mole concept?",
+    "answer": "A mole is a unit representing 6.022 × 10²³ particles (Avogadro's number). One mole of any element has a mass equal to its atomic mass in grams. For example, one mole of carbon-12 weighs exactly 12 grams and contains 6.022 × 10²³ atoms. It bridges atomic-scale and macroscopic measurements."
+  },
+  {
+    "id": 56,
+    "subject": "Chemistry",
+    "question": "What are the states of matter?",
+    "answer": "The classical states are solid (fixed shape and volume, particles tightly packed), liquid (fixed volume, takes container shape, particles loosely packed), and gas (fills container, particles widely spaced). Plasma is the fourth state with ionized particles. Transitions include melting, boiling, sublimation, and condensation."
+  },
+  {
+    "id": 57,
+    "subject": "Chemistry",
+    "question": "What is an oxidation-reduction (redox) reaction?",
+    "answer": "Redox reactions involve electron transfer between species. Oxidation is the loss of electrons (increase in oxidation state); reduction is the gain of electrons (decrease in oxidation state). They always occur together. Mnemonic: OIL RIG (Oxidation Is Loss, Reduction Is Gain). Examples include rusting and combustion."
+  },
+  {
+    "id": 58,
+    "subject": "Chemistry",
+    "question": "What is the ideal gas law?",
+    "answer": "The ideal gas law PV = nRT relates pressure (P), volume (V), amount (n in moles), gas constant (R = 8.314 J/mol·K), and temperature (T in Kelvin). It combines Boyle's, Charles's, and Avogadro's laws. Real gases deviate at high pressure and low temperature; the van der Waals equation corrects for this."
+  },
+  {
+    "id": 59,
+    "subject": "Chemistry",
+    "question": "What is electronegativity?",
+    "answer": "Electronegativity is the ability of an atom to attract shared electrons in a chemical bond. Fluorine is the most electronegative element (3.98 on the Pauling scale). Electronegativity increases across a period and decreases down a group. Large differences in electronegativity lead to ionic bonds; small differences to covalent bonds."
+  },
+  {
+    "id": 60,
+    "subject": "Chemistry",
+    "question": "What is Le Chatelier's principle?",
+    "answer": "Le Chatelier's principle states that if a dynamic equilibrium is disturbed by changing conditions, the system shifts to partially counteract the change and restore a new equilibrium. For example, increasing concentration of a reactant shifts equilibrium toward products; increasing temperature favors the endothermic direction."
+  },
+  {
+    "id": 61,
+    "subject": "Chemistry",
+    "question": "What is a catalyst and how does it work?",
+    "answer": "A catalyst is a substance that increases the rate of a chemical reaction without being consumed. It works by providing an alternative reaction pathway with lower activation energy. Catalysts do not change the equilibrium position or the thermodynamics of a reaction. Enzymes are biological catalysts."
+  },
+  {
+    "id": 62,
+    "subject": "Chemistry",
+    "question": "What is the electron configuration of an atom?",
+    "answer": "Electron configuration describes the distribution of electrons in atomic orbitals. Electrons fill orbitals in order of increasing energy following the Aufbau principle, Pauli exclusion principle (max 2 electrons per orbital), and Hund's rule (one electron per degenerate orbital before pairing). Example: Carbon is 1s² 2s² 2p²."
+  },
+  {
+    "id": 63,
+    "subject": "Chemistry",
+    "question": "What are isotopes?",
+    "answer": "Isotopes are atoms of the same element with the same number of protons but different numbers of neutrons, giving them different mass numbers. For example, Carbon-12 and Carbon-14 are isotopes of carbon. Isotopes have identical chemical properties but different physical properties. Some are radioactive."
+  },
+  {
+    "id": 64,
+    "subject": "Chemistry",
+    "question": "What is stoichiometry?",
+    "answer": "Stoichiometry is the quantitative study of reactants and products in chemical reactions. It uses balanced equations and mole ratios to calculate amounts. Steps: balance the equation, convert to moles, use mole ratios, convert to desired units. The limiting reagent determines the maximum product yield."
+  },
+  {
+    "id": 65,
+    "subject": "Chemistry",
+    "question": "What is an acid and a base according to Brønsted-Lowry theory?",
+    "answer": "In the Brønsted-Lowry theory, an acid is a proton (H⁺) donor and a base is a proton acceptor. This is broader than the Arrhenius definition. Conjugate acid-base pairs differ by one proton. For example, in HCl + H₂O → H₃O⁺ + Cl⁻, HCl is the acid and H₂O is the base."
+  },
+  {
+    "id": 66,
+    "subject": "Chemistry",
+    "question": "What is the difference between organic and inorganic chemistry?",
+    "answer": "Organic chemistry studies carbon-containing compounds and their reactions, including hydrocarbons, alcohols, and polymers. Inorganic chemistry covers all other elements and their compounds, including metals, minerals, and coordination compounds. There is overlap, such as organometallic chemistry."
+  },
+  {
+    "id": 67,
+    "subject": "Chemistry",
+    "question": "What is chemical equilibrium?",
+    "answer": "Chemical equilibrium is reached when a reversible reaction's forward and reverse rates are equal, so concentrations remain constant. The equilibrium constant K = [products]/[reactants] (each raised to their stoichiometric coefficients). K >> 1 means products favored; K << 1 means reactants favored."
+  },
+  {
+    "id": 68,
+    "subject": "Chemistry",
+    "question": "What is the law of conservation of mass?",
+    "answer": "The law of conservation of mass states that mass is neither created nor destroyed in a chemical reaction. The total mass of reactants equals the total mass of products. This is why chemical equations must be balanced. Discovered by Antoine Lavoisier, it is the foundation of stoichiometry."
+  },
+  {
+    "id": 69,
+    "subject": "Chemistry",
+    "question": "What are the types of chemical reactions?",
+    "answer": "Main types: (1) Synthesis/combination: A + B → AB; (2) Decomposition: AB → A + B; (3) Single displacement: A + BC → AC + B; (4) Double displacement/metathesis: AB + CD → AD + CB; (5) Combustion: fuel + O₂ → CO₂ + H₂O; (6) Redox: electron transfer reactions."
+  },
+  {
+    "id": 70,
+    "subject": "Chemistry",
+    "question": "What is the structure of DNA?",
+    "answer": "DNA (deoxyribonucleic acid) is a double helix of two antiparallel polynucleotide strands. Each strand has a sugar-phosphate backbone with nitrogenous bases (adenine, thymine, guanine, cytosine) pointing inward. Bases pair via hydrogen bonds: A-T (2 bonds) and G-C (3 bonds). Watson and Crick discovered this structure in 1953."
+  },
+  {
+    "id": 71,
+    "subject": "Chemistry",
+    "question": "What is entropy in chemistry?",
+    "answer": "In chemistry, entropy (S) measures the dispersal of energy and matter. The second law of thermodynamics states that the universe's entropy tends to increase. Gibbs free energy (ΔG = ΔH - TΔS) determines reaction spontaneity: negative ΔG means spontaneous. Entropy increases with disorder, temperature, and number of particles."
+  },
+  {
+    "id": 72,
+    "subject": "Chemistry",
+    "question": "What is an exothermic and endothermic reaction?",
+    "answer": "An exothermic reaction releases heat to the surroundings (ΔH < 0), such as combustion. An endothermic reaction absorbs heat (ΔH > 0), such as photosynthesis or dissolving ammonium nitrate in water. The enthalpy change determines whether the reaction heats or cools the surroundings."
+  },
+  {
+    "id": 73,
+    "subject": "Chemistry",
+    "question": "What is the concept of hybridization?",
+    "answer": "Hybridization is the mixing of atomic orbitals to form new hybrid orbitals for bonding. Types: sp (linear, 180°, e.g. BeCl₂), sp² (trigonal planar, 120°, e.g. BF₃), sp³ (tetrahedral, 109.5°, e.g. CH₄), sp³d (trigonal bipyramidal), sp³d² (octahedral). It explains molecular geometry."
+  },
+  {
+    "id": 74,
+    "subject": "Chemistry",
+    "question": "What is molarity?",
+    "answer": "Molarity (M) is the concentration of a solution expressed as moles of solute per liter of solution: M = moles/volume(L). A 1 M NaCl solution contains 1 mole (58.44 g) of NaCl per liter. It is used in dilution calculations (M₁V₁ = M₂V₂) and stoichiometric solution chemistry."
+  },
+  {
+    "id": 75,
+    "subject": "Chemistry",
+    "question": "What is the octet rule?",
+    "answer": "The octet rule states that atoms tend to gain, lose, or share electrons to achieve a full outer shell of 8 electrons, resembling the electron configuration of noble gases. Exceptions include hydrogen (duet), elements with expanded octets (like P and S), and electron-deficient molecules (like BF₃)."
+  },
+  {
+    "id": 76,
+    "subject": "Computer Science",
+    "question": "What is an algorithm?",
+    "answer": "An algorithm is a finite sequence of well-defined, unambiguous instructions to solve a specific problem or perform a computation. Algorithms have input, output, definiteness, finiteness, and effectiveness. They are the foundation of computer science. Efficiency is measured using Big-O notation for time and space complexity."
+  },
+  {
+    "id": 77,
+    "subject": "Computer Science",
+    "question": "What is the difference between a stack and a queue?",
+    "answer": "A stack is a LIFO (Last In, First Out) data structure — the last element added is the first removed (push/pop). A queue is a FIFO (First In, First Out) structure — the first element added is the first removed (enqueue/dequeue). Stacks are used in recursion and undo operations; queues in BFS and task scheduling."
+  },
+  {
+    "id": 78,
+    "subject": "Computer Science",
+    "question": "What is Big-O notation?",
+    "answer": "Big-O notation describes the upper bound of an algorithm's time or space complexity as input size grows. Common classes: O(1) constant, O(log n) logarithmic, O(n) linear, O(n log n) linearithmic, O(n²) quadratic, O(2ⁿ) exponential. It helps compare algorithm efficiency for large inputs."
+  },
+  {
+    "id": 79,
+    "subject": "Computer Science",
+    "question": "What is object-oriented programming (OOP)?",
+    "answer": "OOP is a programming paradigm based on objects containing data (attributes) and code (methods). Four pillars: (1) Encapsulation — bundling data with methods; (2) Abstraction — hiding complexity; (3) Inheritance — creating new classes from existing ones; (4) Polymorphism — objects taking many forms. Languages: Java, Python, C++."
+  },
+  {
+    "id": 80,
+    "subject": "Computer Science",
+    "question": "What is a binary search tree (BST)?",
+    "answer": "A BST is a binary tree where for each node, all values in the left subtree are smaller and all values in the right subtree are larger. This property enables efficient search, insertion, and deletion in O(log n) average time. Imbalanced BSTs degrade to O(n); self-balancing trees (AVL, Red-Black) fix this."
+  },
+  {
+    "id": 81,
+    "subject": "Computer Science",
+    "question": "What is recursion in programming?",
+    "answer": "Recursion is a technique where a function calls itself to solve a problem by breaking it into smaller subproblems. It requires a base case (stopping condition) and a recursive case. Examples: factorial, Fibonacci, tree traversal. Each call adds a frame to the call stack. Tail recursion can be optimized by compilers."
+  },
+  {
+    "id": 82,
+    "subject": "Computer Science",
+    "question": "What is the difference between SQL and NoSQL databases?",
+    "answer": "SQL databases are relational, use structured schemas with tables and SQL queries, and support ACID transactions (e.g., PostgreSQL, MySQL). NoSQL databases are non-relational, schema-flexible, and optimized for specific use cases: document stores (MongoDB), key-value (Redis), column-family (Cassandra), graph (Neo4j). NoSQL scales horizontally more easily."
+  },
+  {
+    "id": 83,
+    "subject": "Computer Science",
+    "question": "What is the TCP/IP model?",
+    "answer": "TCP/IP is a layered networking model with four layers: (1) Network Access — physical data transmission; (2) Internet — IP addressing and routing; (3) Transport — TCP (reliable) or UDP (fast); (4) Application — HTTP, FTP, DNS, SMTP. It is the foundation of the internet and modern networking."
+  },
+  {
+    "id": 84,
+    "subject": "Computer Science",
+    "question": "What is a hash table?",
+    "answer": "A hash table is a data structure that maps keys to values using a hash function. The hash function converts keys to array indices for O(1) average-case lookup, insertion, and deletion. Collisions (multiple keys mapping to the same index) are handled by chaining or open addressing. Used in dictionaries and caches."
+  },
+  {
+    "id": 85,
+    "subject": "Computer Science",
+    "question": "What is the difference between a process and a thread?",
+    "answer": "A process is an independent program in execution with its own memory space. A thread is a lightweight unit of execution within a process that shares the process's memory. Threads enable concurrency within a process. Inter-process communication is slower than inter-thread communication. Context switching between processes is costlier."
+  },
+  {
+    "id": 86,
+    "subject": "Computer Science",
+    "question": "What is machine learning?",
+    "answer": "Machine learning is a subset of AI where systems learn from data without being explicitly programmed. Types: supervised learning (labeled data — classification, regression), unsupervised learning (unlabeled data — clustering, dimensionality reduction), and reinforcement learning (agent learns via rewards). Key algorithms: linear regression, decision trees, neural networks, SVMs."
+  },
+  {
+    "id": 87,
+    "subject": "Computer Science",
+    "question": "What is a neural network?",
+    "answer": "A neural network is a computational model inspired by biological neurons. It consists of layers of interconnected nodes: input layer, hidden layers, and output layer. Each connection has a weight; nodes apply activation functions. Networks learn by adjusting weights via backpropagation. Deep learning uses many hidden layers."
+  },
+  {
+    "id": 88,
+    "subject": "Computer Science",
+    "question": "What is the difference between BFS and DFS?",
+    "answer": "BFS (Breadth-First Search) explores all neighbors at the current depth before moving deeper, using a queue. It finds shortest paths in unweighted graphs. DFS (Depth-First Search) explores as far as possible along each branch before backtracking, using a stack. DFS uses less memory; BFS guarantees shortest path."
+  },
+  {
+    "id": 89,
+    "subject": "Computer Science",
+    "question": "What is an API?",
+    "answer": "An API (Application Programming Interface) is a set of rules and protocols that allows different software applications to communicate. REST APIs use HTTP methods (GET, POST, PUT, DELETE) and return JSON/XML. APIs enable modular design, third-party integration, and microservices architecture."
+  },
+  {
+    "id": 90,
+    "subject": "Computer Science",
+    "question": "What is the difference between compiled and interpreted languages?",
+    "answer": "Compiled languages (C, C++, Rust) are translated entirely to machine code before execution, offering faster runtime. Interpreted languages (Python, JavaScript) are executed line by line by an interpreter, offering flexibility and easier debugging. JIT compilation (Java, C#) combines both approaches. Modern boundaries are increasingly blurred."
+  },
+  {
+    "id": 91,
+    "subject": "Computer Science",
+    "question": "What is dynamic programming?",
+    "answer": "Dynamic programming (DP) solves complex problems by breaking them into overlapping subproblems and storing results to avoid redundant computation. Two approaches: top-down (memoization — recursive with cache) and bottom-up (tabulation — iterative). Classic examples: Fibonacci, knapsack, longest common subsequence, shortest paths."
+  },
+  {
+    "id": 92,
+    "subject": "Computer Science",
+    "question": "What is the CAP theorem?",
+    "answer": "The CAP theorem states that a distributed system can provide at most two of three guarantees simultaneously: Consistency (all nodes see the same data), Availability (every request gets a response), and Partition tolerance (system works despite network failures). Since partitions are inevitable, systems choose between CP and AP."
+  },
+  {
+    "id": 93,
+    "subject": "Computer Science",
+    "question": "What is version control and why is Git popular?",
+    "answer": "Version control tracks changes to files over time, enabling collaboration and rollback. Git is a distributed VCS where every developer has a full repository copy. Key features: branching, merging, staging area, fast performance, and offline work. GitHub/GitLab host repositories. Core commands: clone, commit, push, pull, merge, branch."
+  },
+  {
+    "id": 94,
+    "subject": "Computer Science",
+    "question": "What is the concept of time complexity?",
+    "answer": "Time complexity measures how an algorithm's runtime grows with input size n. Expressed using Big-O notation. Common classes: O(1) — hash lookup; O(log n) — binary search; O(n) — linear search; O(n log n) — merge sort; O(n²) — bubble sort; O(2ⁿ) — brute-force subset generation. Lower is better for large inputs."
+  },
+  {
+    "id": 95,
+    "subject": "Computer Science",
+    "question": "What is the OSI model?",
+    "answer": "The OSI (Open Systems Interconnection) model has 7 layers: (1) Physical, (2) Data Link, (3) Network, (4) Transport, (5) Session, (6) Presentation, (7) Application. Each layer has specific protocols and functions. It provides a standard framework for networking. Mnemonic: 'Please Do Not Throw Sausage Pizza Away'."
+  },
+  {
+    "id": 96,
+    "subject": "Computer Science",
+    "question": "What is the difference between HTTP and HTTPS?",
+    "answer": "HTTP (HyperText Transfer Protocol) transmits data in plaintext. HTTPS adds SSL/TLS encryption, ensuring data confidentiality, integrity, and authentication. HTTPS uses port 443 (HTTP uses 80). TLS handshake establishes encrypted session. HTTPS is essential for security — passwords, payments, and personal data should always use HTTPS."
+  },
+  {
+    "id": 97,
+    "subject": "Computer Science",
+    "question": "What is cloud computing?",
+    "answer": "Cloud computing delivers computing resources (servers, storage, databases, networking, software) over the internet on demand. Service models: IaaS (infrastructure — AWS EC2), PaaS (platform — Heroku), SaaS (software — Gmail). Deployment: public, private, hybrid. Benefits: scalability, cost efficiency, global availability."
+  },
+  {
+    "id": 98,
+    "subject": "Computer Science",
+    "question": "What is a linked list?",
+    "answer": "A linked list is a linear data structure where elements (nodes) are connected via pointers. Each node contains data and a reference to the next node. Types: singly linked (one direction), doubly linked (both directions), circular (last points to first). Advantages: dynamic size, O(1) insertion/deletion. Disadvantage: O(n) access time."
+  },
+  {
+    "id": 99,
+    "subject": "Computer Science",
+    "question": "What is containerization and how does Docker work?",
+    "answer": "Containerization packages an application with its dependencies into a container that runs consistently across environments. Docker uses OS-level virtualization with shared kernel, making containers lighter than VMs. Key concepts: Dockerfile (build instructions), images (templates), containers (running instances), Docker Hub (registry)."
+  },
+  {
+    "id": 100,
+    "subject": "Computer Science",
+    "question": "What is a sorting algorithm and what are the common types?",
+    "answer": "Sorting algorithms arrange elements in a specific order. Common types: Bubble Sort O(n²), Selection Sort O(n²), Insertion Sort O(n²), Merge Sort O(n log n), Quick Sort O(n log n) avg, Heap Sort O(n log n). Merge Sort is stable; Quick Sort is fastest in practice. Python uses TimSort, a hybrid of Merge and Insertion sort."
+  },
+  {
+    "id": 101,
+    "subject": "Computer Science",
+    "question": "What is a design pattern in software engineering?",
+    "answer": "Design patterns are reusable solutions to common software design problems. Categories: Creational (Singleton, Factory, Builder), Structural (Adapter, Decorator, Facade), Behavioral (Observer, Strategy, Command). Introduced by the Gang of Four (GoF). They promote code reuse, flexibility, and maintainability."
+  },
+  {
+    "id": 102,
+    "subject": "Physics",
+    "question": "What is the principle of superposition?",
+    "answer": "The principle of superposition states that when two or more waves overlap, the resultant displacement at any point equals the sum of individual displacements. This leads to constructive interference (waves add) and destructive interference (waves cancel). It applies to sound, light, water waves, and quantum mechanics."
+  },
+  {
+    "id": 103,
+    "subject": "Physics",
+    "question": "What is angular momentum?",
+    "answer": "Angular momentum (L) is the rotational analog of linear momentum, defined as L = Iω (moment of inertia times angular velocity) or L = r × p (cross product of position and momentum). It is conserved in the absence of external torques. This explains why spinning figure skaters speed up when pulling in their arms."
+  },
+  {
+    "id": 104,
+    "subject": "Mathematics",
+    "question": "What is a logarithm?",
+    "answer": "A logarithm is the inverse of exponentiation. log_b(x) = y means b^y = x. Common bases: 10 (common log), e ≈ 2.718 (natural log, ln), 2 (used in CS). Properties: log(ab) = log(a)+log(b), log(a/b) = log(a)-log(b), log(aⁿ) = n·log(a). Logarithms convert multiplication to addition."
+  },
+  {
+    "id": 105,
+    "subject": "Mathematics",
+    "question": "What is the Cauchy-Schwarz inequality?",
+    "answer": "The Cauchy-Schwarz inequality states |⟨u,v⟩| ≤ ‖u‖·‖v‖ for any vectors u and v in an inner product space. Equality holds when the vectors are linearly dependent. In Rⁿ: (Σaᵢbᵢ)² ≤ (Σaᵢ²)(Σbᵢ²). It is fundamental in linear algebra, analysis, and probability theory."
+  },
+  {
+    "id": 106,
+    "subject": "Chemistry",
+    "question": "What are Van der Waals forces?",
+    "answer": "Van der Waals forces are weak intermolecular forces including London dispersion forces (induced dipole-dipole), dipole-dipole interactions, and hydrogen bonding. London forces exist between all molecules; dipole forces between polar molecules. They are weaker than covalent or ionic bonds but crucial for boiling points, viscosity, and protein folding."
+  },
+  {
+    "id": 107,
+    "subject": "Chemistry",
+    "question": "What is the rate of a chemical reaction?",
+    "answer": "The reaction rate measures how fast reactants are consumed or products are formed over time. Rate = -d[Reactant]/dt = d[Product]/dt. Affected by concentration, temperature (Arrhenius equation), surface area, catalysts, and nature of reactants. Rate laws (rate = k[A]ⁿ[B]ᵐ) are determined experimentally."
+  },
+  {
+    "id": 108,
+    "subject": "Computer Science",
+    "question": "What is the difference between REST and GraphQL?",
+    "answer": "REST uses multiple endpoints with fixed data structures and HTTP methods. GraphQL uses a single endpoint where clients specify exactly what data they need via queries. REST can over-fetch or under-fetch data; GraphQL eliminates this. REST is simpler and cacheable; GraphQL is more flexible and reduces network requests."
+  },
+  {
+    "id": 109,
+    "subject": "Computer Science",
+    "question": "What is a microservices architecture?",
+    "answer": "Microservices architecture structures an application as a collection of small, independently deployable services, each running its own process and communicating via APIs. Benefits: independent scaling, technology diversity, fault isolation, easier deployment. Challenges: distributed system complexity, data consistency, network latency. Contrast with monolithic architecture."
+  },
+  {
+    "id": 110,
+    "subject": "Computer Science",
+    "question": "What is the concept of Big Data?",
+    "answer": "Big Data refers to datasets too large or complex for traditional processing. Characterized by the 5 V's: Volume (scale), Velocity (speed), Variety (types), Veracity (quality), Value (usefulness). Technologies: Hadoop, Spark, Kafka, NoSQL databases. Applications: recommendation systems, fraud detection, genomics, IoT analytics."
+  },
+  {
+    "id": 111,
+    "subject": "Physics",
+    "question": "What is the Stefan-Boltzmann law?",
+    "answer": "The Stefan-Boltzmann law states that the total energy radiated per unit surface area of a black body per unit time is proportional to the fourth power of its absolute temperature: P = σT⁴, where σ ≈ 5.67 × 10⁻⁸ W/m²K⁴. It is fundamental in astrophysics for determining stellar luminosities."
+  },
+  {
+    "id": 112,
+    "subject": "Physics",
+    "question": "What is the Bernoulli's principle?",
+    "answer": "Bernoulli's principle states that within a horizontal flow of fluid, points of higher speed have lower pressure and vice versa. Mathematically: P + ½ρv² + ρgh = constant along a streamline. It explains airplane lift, the Venturi effect, and why shower curtains blow inward."
+  },
+  {
+    "id": 113,
+    "subject": "Mathematics",
+    "question": "What is graph theory?",
+    "answer": "Graph theory studies mathematical structures consisting of vertices (nodes) connected by edges. Graphs can be directed or undirected, weighted or unweighted. Key concepts: paths, cycles, connectivity, trees, bipartite graphs. Applications: social networks, routing algorithms, scheduling, circuit design, and the Google PageRank algorithm."
+  },
+  {
+    "id": 114,
+    "subject": "Mathematics",
+    "question": "What is the Bayes' theorem?",
+    "answer": "Bayes' theorem calculates conditional probabilities: P(A|B) = P(B|A)·P(A)/P(B). It updates the probability of a hypothesis given new evidence. P(A) is the prior, P(A|B) is the posterior, P(B|A) is the likelihood. It is fundamental in statistics, machine learning, medical diagnosis, and spam filtering."
+  },
+  {
+    "id": 115,
+    "subject": "Chemistry",
+    "question": "What is the VSEPR theory?",
+    "answer": "VSEPR (Valence Shell Electron Pair Repulsion) theory predicts molecular geometry by minimizing repulsion between electron pairs around a central atom. Shapes include linear (2 pairs), trigonal planar (3), tetrahedral (4), trigonal bipyramidal (5), and octahedral (6). Lone pairs affect geometry more than bonding pairs."
+  },
+  {
+    "id": 116,
+    "subject": "Computer Science",
+    "question": "What is the difference between symmetric and asymmetric encryption?",
+    "answer": "Symmetric encryption uses the same key for encryption and decryption (AES, DES) — fast but requires secure key exchange. Asymmetric encryption uses a public-private key pair (RSA, ECC) — slower but solves key distribution. HTTPS uses both: asymmetric for key exchange, then symmetric for data. Asymmetric also enables digital signatures."
+  },
+  {
+    "id": 117,
+    "subject": "Computer Science",
+    "question": "What is the Turing machine?",
+    "answer": "A Turing machine is a theoretical model of computation consisting of an infinite tape, a read/write head, a state register, and a transition table. It can simulate any algorithm. A problem is computable if a Turing machine can solve it. The Church-Turing thesis states Turing machines capture the intuitive notion of computability."
+  },
+  {
+    "id": 118,
+    "subject": "Physics",
+    "question": "What is the concept of work in physics?",
+    "answer": "In physics, work is done when a force causes displacement: W = F·d·cos(θ), where θ is the angle between force and displacement. Work is a scalar measured in joules. Positive work increases energy; negative work decreases it. No work is done if force is perpendicular to displacement or if there is no displacement."
+  },
+  {
+    "id": 119,
+    "subject": "Physics",
+    "question": "What is capacitance?",
+    "answer": "Capacitance is the ability of a system to store electric charge per unit voltage: C = Q/V, measured in farads (F). A capacitor consists of two conductors separated by a dielectric. Energy stored: E = ½CV². Capacitors are used in filtering, timing circuits, energy storage, and coupling/decoupling in electronics."
+  },
+  {
+    "id": 120,
+    "subject": "Mathematics",
+    "question": "What is the Riemann integral?",
+    "answer": "The Riemann integral approximates the area under a curve by dividing it into thin rectangles and taking the limit as rectangle width approaches zero. For f on [a,b]: ∫ₐᵇ f(x)dx = lim(n→∞) Σf(xᵢ*)Δx. It provides the foundation for definite integrals in calculus, though the Lebesgue integral generalizes it."
+  }
+]

@@ -1,0 +1,13 @@
+version: "3.8"
+
+services:
+  edutech-qa:
+    build: .
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    restart: unless-stopped
